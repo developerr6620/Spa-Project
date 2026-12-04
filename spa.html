@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa & Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            max-width: 1640px;
+            margin: 0 auto;
+        }
+
+        .rightside-menu {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        ul.menu-list {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        header.site-header {
+            position: absolute;
+            top: 20px;
+            width: 100%;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .left-header-logo img {
+            width: 100%;
+            /* Adjust the width as needed */
+            height: auto;
+            /* Maintain aspect ratio */
+        }
+
+        .menu-list li a {
+            text-decoration: none;
+            font-family: Montserrat;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #FFFFFF;
+        }
+
+        a.contact-btn {
+            text-decoration: none;
+            padding: 15px 30px;
+            color: #FFFFFF;
+            background-color: #E83B96;
+            border-radius: 70px;
+            font-family: Montserrat;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 18px;
+            line-height: 100%;
+            letter-spacing: 0%;
+        }
+
+        /*hero section css starts here*/
+        .hero-header-section {
+            position: relative;
+        }
+
+        .hero-header-section img {
+            width: 100%;
+            height: auto;
+            /* Maintain aspect ratio */
+        }
+
+        .hero-section-contentS {
+            position: absolute;
+            z-index: 1;
+            align-items: end;
+            top: 45%;
+            width: 100%;
+        }
+
+        .left-hero-content {
+            width: 55%;
+        }
+
+        .side-leave {
+            position: absolute;
+            width: 183px;
+            top: 25%;
+        }
+
+        h1.h1-title {
+            color: #FFFF;
+            font-family: Montserrat;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 64px;
+            line-height: 86px;
+            letter-spacing: 0%;
+            width: 100%;
+        }
+
+        p.hero-subtitle {
+            font-family: Montserrat;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 22px;
+            line-height: 36px;
+            letter-spacing: 0%;
+            color: #FFFFFF;
+            width: 29%;
+        }
+
+        .contact-btn::after {
+            content: "";
+            background-image: url('./arrow-right.png');
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+        /*hero section section css end here*/
+
+        /*POWER SPA section css start here*/
+        .we-are-power-spa {
+            padding: 100px 0;
+            background-color: #FFF;
+            /* Example background color */
+        }
+
+        .spa-content {
+            display: flex;
+            gap: 60px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h2 {
+            font-family: Montserrat;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 60px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-align: left;
+            text-transform: capitalize;
+        }
+
+        h6 {
+            font-family: Montserrat;
+            font-weight: 600;
+            font-size: 24px;
+            line-height: 30px;
+            letter-spacing: 0%;
+            text-transform: uppercase;
+            text-align: left;
+        }
+
+        p {
+            font-family: Montserrat;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 20px;
+            line-height: 32px;
+            letter-spacing: 0%;
+            text-align: left;
+        }
+
+        h2.power-spa-title {
+            padding: 20px 0;
+        }
+
+        h6.power-spa-subtitle {
+            padding: 0 0 20px 0;
+        }
+
+        p.power-spa-description {
+            padding: 0 0 10px 0;
+        }
+
+        .facility {
+            background-color: #F6F5EF;
+        }
+
+        .facility-even-info,
+        .facility-odd-info {
+            height: 394px;
+            width: 410px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .facility-first-row,
+        .facility-second-row {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+
+        .facility-even-description {
+            text-align: center;
+        }
+
+        h2.facility-title {
+            text-align: center;
+        }
+
+        .facility-content-title {
+            padding: 20px 0 30px 0;
+        }
+
+        span {
+            font-family: Montserrat;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 80px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-align: center;
+            vertical-align: middle;
+            color: #E83B96;
+
+        }
+
+        .facility {
+            padding: 80px 0;
+        }
+
+        /*POWER SPA section css start here*/
+
+        .management-section {
+            padding: 80px 0;
+        }
+
+        .management-content {
+            display: flex;
+            gap: 50px;
+        }
+        .power-management-subtitle{
+            color:#E83B96;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="menu">
+                <div class="left-header-logo">
+                    <img src="./header-logo.png" alt="Spa & Beauty Logo">
+                </div>
+                <div class="rightside-menu">
+                    <div class="menu-and-button">
+                        <nav>
+                            <ul class="menu-list">
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#about">About us</a></li>
+                                <li><a href="#services">Facility</a></li>
+                                <li><a href="#contact">Business Stories</a></li>
+                                <li><a href="#contact">Our Team</a></li>
+                                <li><a href="#blog">Testimonials</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="contact-button">
+                        <a href="#contact" class="contact-btn">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="hero-header-section">
+        <div class="hero-image">
+            <img src="./hero-section.png" alt="Hero Header Image">
+        </div>
+        <div class="side-leave">
+            <img src="./hero-side-leave.png" alt="Side Leave Image">
+        </div>
+        <div class="hero-section-contentS">
+            <div class="container">
+                <div class="hero-section-content">
+                    <div class="left-hero-content">
+                        <h1 class="h1-title">Spa & Beauty Management
+                            by POWER SPA</h1>
+                        <p class="hero-subtitle">We manage the spa,
+                            the beauty salon and health club
+                            at your hotel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="we-are-power-spa">
+        <div class="container">
+            <div class="spa-content">
+                <div class="spa-power-left">
+                    <img src="./we-are-power-spa.png" alt="Spa Power Left Image">
+                </div>
+                <div class="spa-power-right">
+                    <div class="spa-power-right-content">
+                        <h2 class="power-spa-title">We Are Power Spa</h2>
+                        <h6 class="power-spa-subtitle">A GLOBAL COMPANY</h6>
+                        <p class="power-spa-description">We propose to manage the health club, spa area, and beauty
+                            salon to the highest standards.We propose to manage the health club, spa area, and beauty
+                            salon to the highest standards.</p>
+                        <p class="power-spa-description">Our team of experts ensures that every aspect of your spa and
+                            beauty management is handled with precision and care.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="facility">
+        <div class="container">
+            <div class="facility-inner-content">
+                <div class="facility-content-title">
+                    <h2 class="facility-title">Our Facility</h2>
+                </div>
+                <div class="facility-content">
+                    <div class="facility-first-row">
+                        <div class="facility-odd-img">
+                            <img src="./facility-img-1.png" alt="Facility Odd Image">
+                        </div>
+                        <div class="facility-even-info">
+                            <span class="facility-number">01.</span>
+                            <p class="facility-even-description">Our state-of-the-art facilities are designed to provide
+                                the
+                                ultimate relaxation and beauty experience.</p>
+                        </div>
+                        <div class="facility-odd-img">
+                            <img src="./facility-img-2.png" alt="Facility Odd Image">
+                        </div>
+                        <div class="facility-even-info">
+                            <span class="facility-number">02.</span>
+                            <p class="facility-even-description">Our state-of-the-art facilities are designed to provide
+                                the
+                                ultimate relaxation and beauty experience.</p>
+                        </div>
+                    </div>
+                    <div class="facility-second-row">
+                        <div class="facility-odd-info">
+                            <span class="facility-number">03.</span>
+                            <p class="facility-even-description">Our state-of-the-art facilities are designed to provide
+                                the
+                                ultimate relaxation and beauty experience.</p>
+                        </div>
+                        <div class="facility-even-img">
+                            <img src="./facility-img-3.png" alt="Facility Even Image">
+                        </div>
+                        <div class="facility-odd-info">
+                            <span class="facility-number">04.</span>
+                            <p class="facility-even-description">Our state-of-the-art facilities are designed to provide
+                                the
+                                ultimate relaxation and beauty experience.</p>
+                        </div>
+                        <div class="facility-even-img">
+                            <img src="./facility-img-4.png" alt="Facility Even Image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <section class="management-section">
+        <div class="container">
+            <div class="management-content">
+                <div class="management-power-left">
+                    <img src="./management-head.png" alt="management Power Left Image">
+                </div>
+                <div class="management-power-right">
+                    <div class="management-power-right-content">
+                        <h2 class="power-management-title">The management heads Susanne Hassepass</h2>
+                        <h6 class="power-management-subtitle">Business history</h6>
+                        <p class="power-management-description">She is a seasoned Spa Quality Manager with experience in
+                            overseeing the standards and operations of some of the largest and most prestigious hotels.
+                        </p>
+                        <p class="power-management-description">Your spa will benefit from the highest quality
+                            standards, rigorously tested quality control processes and sophisticated visual and online
+                            marketing strategies.</p>
+                        <p class="power-management-description">Her leadership ensures that the spa maintains its
+                            reputation for excellence and continues to deliver exceptional experiences to its clients.
+                        </p>
+                        <p class="power-management-description">She has a proven track record of successfully managing
+                            high-end spa operations and is committed to maintaining the highest standards of service and
+                            quality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
